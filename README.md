@@ -23,11 +23,19 @@ Linguagens que sei:
 />
 <img 
     align="left" 
-    alt="patapim" 
-    title="patapim"
+    alt="java script" 
+    title="java script"
     width="45px" 
     style="padding-right: 10px;" 
-    src="https://img.itch.zone/aW1hZ2UvMzUwMjQ2NS8yMDg4NTQ5MS5wbmc=/347x500/a1CCq%2B.png" 
+    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtW41-f13wcfMVqPEl9X70IAV9fvf7oYE6svE8e4xIEA&s=10" 
+/>
+<img 
+    align="left" 
+    alt="html" 
+    title="html"
+    width="45px" 
+    style="padding-right: 10px;" 
+    src="https://prosimples.com/wp-content/uploads/2024/01/html.png" 
 />
 <br/>
 <br/>
