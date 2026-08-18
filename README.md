@@ -8,6 +8,7 @@
 </p>
 
 Linguagens que sei:
+<br>
 <img 
     alt="C" 
     title="C"
