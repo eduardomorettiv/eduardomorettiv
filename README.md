@@ -30,6 +30,13 @@ Linguagens que sei:
     style="padding-right: 10px;" 
     src="https://prosimples.com/wp-content/uploads/2024/01/html.png" 
 />
+<img 
+    alt="css" 
+    title="css"
+    width="45px" 
+    style="padding-right: 10px;" 
+    src="https://images.icon-icons.com/2107/PNG/512/file_type_css_icon_130661.png" 
+/>
 <br/>
 <br/>
 
