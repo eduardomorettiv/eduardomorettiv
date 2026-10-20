@@ -28,7 +28,7 @@ Linguagens que sei:
     title="html"
     width="45px" 
     style="padding-right: 10px;" 
-    src="https://prosimples.com/wp-content/uploads/2024/01/html.png" 
+    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/3840px-HTML5_logo_and_wordmark.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" 
 />
 <img 
     alt="css" 
