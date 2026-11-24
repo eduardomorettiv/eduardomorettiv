@@ -40,7 +40,7 @@ Linguagens que sei:
 <br/>
 <br/>
 
-<br><br>
+<br>
 <div align="center">
 <img src="https://streak-stats.demolab.com?user=eduardomorettiv&theme=dark&hide_border=true&locale=pt_BR" />
     </div>
