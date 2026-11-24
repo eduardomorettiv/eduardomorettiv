@@ -4,7 +4,7 @@
 <br><br>
 
 <p>
-  <img align="right" src="https://media.tenor.com/ePGZeOFgCBwAAAAM/davy-jones-provando-monster-de-cafe-e-no-finalzinho-vem-um-negocinho.gif" width="300">
+  <img align="right" src="https://media.tenor.com/ePGZeOFgCBwAAAAM/davy-jones-provando-monster-de-cafe-e-no-finalzinho-vem-um-negocinho.gif" width="320">
 </p>
 
 Linguagens que sei:
