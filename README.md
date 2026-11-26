@@ -6,7 +6,7 @@
 <img 
     alt="programação gif" 
     title="programação gif" 
-    width="200px"
+    width="350px"
     src="https://cdn-wcsm.alura.com.br/2025/04/imagem1-46.gif"
     align="right"
 />
@@ -42,5 +42,5 @@ Linguagens que sei:
 
 <br>
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=eduardomorettiv&theme=dark&hide_border=true&locale=pt_BR" />
+<img src="https://streak-stats.demolab.com?user=eduardomorettiv&theme=dark&hide_border=true&locale=pt_BR" align="left"/>
     </div>
