@@ -6,7 +6,7 @@
 <img 
     alt="programação gif" 
     title="programação gif" 
-    width="350px"
+    width="330px"
     src="https://cdn-wcsm.alura.com.br/2025/04/imagem1-46.gif"
     align="right"
 />
