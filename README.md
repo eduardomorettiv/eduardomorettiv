@@ -3,7 +3,13 @@
 </picture>
 <br><br>
 
-<img alt="programação gif" title="programação gif" width="45px" src="https://cdn-wcsm.alura.com.br/2025/04/imagem1-46.gif"/>
+<img 
+    alt="programação gif" 
+    title="programação gif" 
+    width="200px"
+    src="https://cdn-wcsm.alura.com.br/2025/04/imagem1-46.gif"
+    align="right"
+/>
 
 Linguagens que sei:
 <br>
