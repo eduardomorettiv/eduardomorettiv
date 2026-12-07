@@ -28,7 +28,7 @@ Linguagens que sei:
 <img 
     alt="html" 
     title="html"
-    width="45px"
+    width="55px"
     src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/3840px-HTML5_logo_and_wordmark.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" 
 />
 <img 
@@ -37,8 +37,14 @@ Linguagens que sei:
     width="45px"
     src="https://images.icon-icons.com/2107/PNG/512/file_type_css_icon_130661.png" 
 />
-<br/>
-<br/>
+<img 
+    alt="sql" 
+    title="sql"
+    width="45px"
+    src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Microsoft_SQL_Server_2025_icon.svg/3840px-Microsoft_SQL_Server_2025_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" 
+/>
+<br>
+<br>
 
 <br>
 <div align="center">
