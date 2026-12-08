@@ -34,7 +34,7 @@ Linguagens que sei:
 <img 
     alt="css" 
     title="css"
-    width="45px"
+    width="48px"
     src="https://images.icon-icons.com/2107/PNG/512/file_type_css_icon_130661.png" 
 />
 <img 
